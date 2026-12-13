@@ -25,3 +25,18 @@ Audio for each of the 700 verses of the Bhagavad Gītā, for the recitation-prac
 
 Verse texts and the chant sources are in [stotrasamhita/gita](https://github.com/stotrasamhita/gita)
 and [stotrasamhita/vani](https://github.com/stotrasamhita/vani).
+
+## Acknowledgements
+
+- **[Vāgdhenu](https://github.com/prathoshap/vagdhenu)**, the Sanskrit chant text-to-speech system that
+  chants each verse in its own metre, by **Prof. Prathosh**, Indian Institute of Science, Bengaluru
+  ([@prathoshap](https://github.com/prathoshap)). Vāgdhenu is built on AI4Bharat IndicF5, NVIDIA
+  BigVGAN-v2 and F5-TTS. See the [project page](https://prathosh.in/vagdhenu/) and the
+  [model on Hugging Face](https://huggingface.co/prathoshap/vagdhenu). Its voice is the author's own.
+  With our thanks.
+- **Śruti drone:** [shanmukhapriya.com, Tambura/Sruthi](https://shanmukhapriya.com/tambura-sruthi) (4 kaṭṭai / F).
+- **Texts:** [Stotra Samhita](https://stotrasamhita.github.io).
+- **Production:** [Stotra Samhita Vani](https://github.com/stotrasamhita/vani), also on
+  [YouTube](https://www.youtube.com/@stotrasamhita-vani).
+
+The chant is AI-generated and may have occasional slips in pronunciation or metre. Corrections are welcome.
